@@ -33,7 +33,7 @@ type RateLimiter struct {
 func NewRateLimiter() *RateLimiter {
 	return &RateLimiter{
 		maxPerBatch:    5,                // 5 emails per batch
-		batchDuration:  30 * time.Minute, // 30 minutes between batches
+		batchDuration:  60 * time.Minute, // 30 minutes between batches
 		delayBetween:   30 * time.Second, // 30 seconds between individual emails
 		batchStartTime: time.Now(),
 	}
